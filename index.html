@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BzzzStudio — Майнкрафт Дизайн, Арты и Рендеры</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Пиксельная сетка на фоне -->
+  <div class="bg-grid"></div>
+  <div class="glow-orb orb-purple"></div>
+  <div class="glow-orb orb-yellow"></div>
+
+  <!-- Шапка -->
+  <header class="navbar">
+    <a href="#" class="logo">
+      <span class="logo-cube">■</span> Bzzz<span>Studio</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#why">Почему мы</a>
+      <a href="#works">Работы</a>
+      <a href="#lore">Лор</a>
+      <a href="#socials" class="btn-nav">Связаться</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content reveal">
+      <div class="badge">Minecraft Design Studio</div>
+      <h1>Куём <span class="text-yellow">пиксельное</span> искусство из <span class="text-purple">аметиста</span> и света</h1>
+      <p class="hero-sub">
+        Арты, 3D-рендеры, скины и визуал для серверов и авторов. Наши маскоты — Аметистовый Голем и Пчёлка Bzzz — следят за качеством каждого пикселя.
+      </p>
+      <div class="hero-btns">
+        <a href="#works" class="btn btn-primary">Смотреть работы</a>
+        <a href="#lore" class="btn btn-outline">Лор персонажей</a>
+      </div>
+    </div>
+
+    <div class="hero-mascots reveal">
+      <div class="mascot-card tilt" data-speed="0.04">
+        <div class="mascot-tag">Хранитель</div>
+        <img src="assets/golem.png" alt="Аметистовый голем" onerror="this.src='https://placehold.co/300x360/1a1329/9d65ff?text=Golem+PNG'">
+        <div class="mascot-name">Аметистовый Голем</div>
+      </div>
+      <div class="mascot-card tilt" data-speed="0.07">
+        <div class="mascot-tag yellow-tag">Креатор</div>
+        <img src="assets/bee.png" alt="Пчёлка Bzzz" onerror="this.src='https://placehold.co/300x360/261f14/ffd100?text=Bee+PNG'">
+        <div class="mascot-name">Пчёлка Bzzz</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Почему мы -->
+  <section id="why" class="section">
+    <div class="section-header reveal">
+      <span class="pixel-label">// 01. ПРЕИМУЩЕСТВА</span>
+      <h2>Почему выбирают <span class="text-yellow">BzzzStudio</span></h2>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">⛏️</div>
+        <h3>Чистый Minecraft-вайб</h3>
+        <p>Не ломаем канон, а прокачиваем его. Понимаем палитры, UV-развёртки, шейдеры и анатомию блоков.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">💎</div>
+        <h3>Аметистовое качество</h3>
+        <p>Ручная прорисовка, выверенные рендеры и исходники в высоком разрешении без размытия и артефактов.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🐝</div>
+        <h3>Скорость как у пчёлки</h3>
+        <p>Чёткие дедлайны, оперативные правки и связь напрямую без бюрократии. Работаем на результат.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🎨</div>
+        <h3>Индивидуальный стиль</h3>
+        <p>Скины, арты, логотипы и оформление под концепт именно твоего проекта или сервера.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Портфолио -->
+  <section id="works" class="section">
+    <div class="section-header reveal">
+      <span class="pixel-label">// 02. ПОРТФОЛИО</span>
+      <h2>Наши <span class="text-purple">работы</span></h2>
+    </div>
+
+    <div class="works-grid">
+      <div class="work-card reveal">
+        <img src="assets/works/work1.png" alt="Работа 1" onerror="this.src='https://placehold.co/600x400/1a1329/ffd100?text=Work+1'">
+        <div class="work-info"><span>Рендер персонажа</span></div>
+      </div>
+      <div class="work-card reveal">
+        <img src="assets/works/work2.png" alt="Работа 2" onerror="this.src='https://placehold.co/600x400/1a1329/9d65ff?text=Work+2'">
+        <div class="work-info"><span>Скин / Модель</span></div>
+      </div>
+      <div class="work-card reveal">
+        <img src="assets/works/work3.png" alt="Работа 3" onerror="this.src='https://placehold.co/600x400/241a38/ffd100?text=Work+3'">
+        <div class="work-info"><span>Арт для сервера</span></div>
+      </div>
+      <div class="work-card reveal">
+        <img src="assets/works/work4.png" alt="Работа 4" onerror="this.src='https://placehold.co/600x400/1a1329/ffd100?text=Work+4'">
+        <div class="work-info"><span>Баннер / Оформление</span></div>
+      </div>
+      <div class="work-card reveal">
+        <img src="assets/works/work5.png" alt="Работа 5" onerror="this.src='https://placehold.co/600x400/1a1329/9d65ff?text=Work+5'">
+        <div class="work-info"><span>3D-сцена</span></div>
+      </div>
+      <div class="work-card reveal">
+        <img src="assets/works/work6.png" alt="Работа 6" onerror="this.src='https://placehold.co/600x400/241a38/ffd100?text=Work+6'">
+        <div class="work-info"><span>Иконки и пиксель-арт</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Лор персонажей (легко заменить текст) -->
+  <section id="lore" class="section">
+    <div class="section-header reveal">
+      <span class="pixel-label">// 03. ЛОР ВСЕЛЕННОЙ</span>
+      <h2>Хранители <span class="text-yellow">BzzzStudio</span></h2>
+    </div>
+
+    <div class="lore-container reveal">
+      <div class="lore-tabs">
+        <button class="lore-tab active" data-target="golem">Аметистовый Голем</button>
+        <button class="lore-tab" data-target="bee">Пчёлка Bzzz</button>
+      </div>
+
+      <!-- ТЕКСТ ЛОРА: просто замени абзацы ниже на свой -->
+      <div class="lore-panel active" id="golem">
+        <h3>Аметистовый Голем — Хранитель Формы</h3>
+        <p>Рождённый в глубоких друзовых пещерах на стыке скал и кристаллов, Голем веками собирал осколки аметиста, чтобы сохранять гармонию пиксельных миров. Его фиолетовая броня впитала свет тысяч блоков, а зелёные лозы на плечах напоминают о жизни, пробивающейся сквозь камень.</p>
+        <p>В студии Голем отвечает за структуру, пропорции и дисциплину: следит, чтобы каждый рендер и модель были крепкими, как обсидиан, и чистыми, как гранёный кристалл.</p>
+      </div>
+
+      <div class="lore-panel" id="bee">
+        <h3>Пчёлка Bzzz — Мастер Пиксельного Нектара</h3>
+        <p>Стремительная искательница ярких идей, чьё жало покрыто кристаллической пыльцой. Пчёлка летает между мирами в поисках сочных оттенков жёлтого и фиолетового, опыляя проекты креативом и превращая обычные скины в нектар визуального удовольствия.</p>
+        <p>В студии Bzzz отвечает за динамику, цветовые акценты и смелые решения. Если нужно добавить работе искры и движения — она уже жужжит рядом.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Соцсети и подвал -->
+  <section id="socials" class="section footer-section">
+    <div class="socials-box reveal">
+      <span class="pixel-label">// 04. КОМЬЮНИТИ</span>
+      <h2>Готовы создать свой <span class="text-yellow">мир</span>?</h2>
+      <p>Пиши нам в любую удобную площадку — обсудим идею, сроки и соберём твой проект.</p>
+      <div class="social-buttons">
+        <a href="https://vk.ru/bzzzstudio" target="_blank" rel="noopener" class="btn btn-social vk">ВКонтакте</a>
+        <a href="https://discord.gg/fTebRVvXNB" target="_blank" rel="noopener" class="btn btn-social discord">Discord</a>
+        <a href="https://t.me/BzzzStudio" target="_blank" rel="noopener" class="btn btn-social tg">Telegram</a>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> BzzzStudio. Сделано с любовью к пикселям и аметисту.</p>
+    </footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

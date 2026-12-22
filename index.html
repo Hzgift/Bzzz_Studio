@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BzzzStudio — Майнкрафт Дизайн, Арты и Рендеры</title>
+  <title>BzzzStudio — Minecraft дизайн, скины, рендеры</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Press+Start+2P&display=swap" rel="stylesheet">
@@ -11,13 +11,19 @@
 </head>
 <body>
 
+  <!-- Прогресс скролла -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Фон -->
   <div class="bg-grid"></div>
   <div class="glow-orb orb-purple"></div>
   <div class="glow-orb orb-yellow"></div>
+  <canvas id="particleCanvas"></canvas>
 
+  <!-- Шапка -->
   <header class="navbar">
     <a href="#" class="logo">
-      <span class="logo-cube">■</span> Bzzz<span>Studio</span>
+      <span class="logo-cube" id="logoCube">■</span> Bzzz<span>Studio</span>
     </a>
     <nav class="nav-links">
       <a href="#why">Почему мы</a>
@@ -27,67 +33,80 @@
     </nav>
   </header>
 
+  <!-- Hero -->
   <section class="hero">
     <div class="hero-content reveal">
-      <div class="badge">Minecraft Design Studio</div>
-      <h1>Куём <span class="text-yellow">пиксельное</span> искусство из <span class="text-purple">аметиста</span> и света</h1>
+      <div class="badge">BZZZ STUDIO // MINECRAFT DESIGN</div>
+      <h1>Делаем <span class="text-yellow">визуал</span> для <span class="text-purple">Minecraft-проектов</span></h1>
       <p class="hero-sub">
-        Арты, 3D-рендеры, скины и визуал для серверов и авторов. Наши маскоты — Аметистовый Голем и Пчёлка Bzzz — следят за качеством каждого пикселя.
+        Скины, 3D-рендеры, арты и оформление для серверов и авторов. Без лишней воды — сразу к делу и с понятными сроками. За порядком следят Громых и Вжик.
       </p>
       <div class="hero-btns">
-        <a href="#works" class="btn btn-primary">Смотреть работы</a>
-        <a href="#lore" class="btn btn-outline">Лор персонажей</a>
+        <a href="#works" class="btn btn-primary">Посмотреть работы</a>
+        <a href="#lore" class="btn btn-outline">Кто мы такие</a>
       </div>
     </div>
 
     <div class="hero-mascots reveal">
-      <div class="mascot-card tilt" data-speed="0.04">
-        <div class="mascot-tag">Хранитель</div>
-        <img src="golem.png" alt="Аметистовый голем" onerror="this.src='https://placehold.co/300x360/1a1329/9d65ff?text=Golem+PNG'">
-        <div class="mascot-name">Аметистовый Голем</div>
+      <div class="mascot-card tilt" data-speed="0.04" id="cardGolem" title="Кликни по Громыху">
+        <div class="mascot-tag">Основа</div>
+        <img src="golem.png" alt="Громых" onerror="this.src='https://placehold.co/300x360/1a1329/9d65ff?text=Gromykh'">
+        <div class="mascot-name">Громых</div>
+        <div class="mascot-role">голем • 3D и порядок</div>
       </div>
-      <div class="mascot-card tilt" data-speed="0.07">
-        <div class="mascot-tag yellow-tag">Креатор</div>
-        <img src="bee.png" alt="Пчёлка Bzzz" onerror="this.src='https://placehold.co/300x360/261f14/ffd100?text=Bee+PNG'">
-        <div class="mascot-name">Пчёлка Bzzz</div>
+      <div class="mascot-card tilt" data-speed="0.07" id="cardBee" title="Кликни по Вжику">
+        <div class="mascot-tag yellow-tag">Движ</div>
+        <img src="bee.png" alt="Вжик" onerror="this.src='https://placehold.co/300x360/261f14/ffd100?text=Vzhik'">
+        <div class="mascot-name">Вжик</div>
+        <div class="mascot-role">пчела • скины и цвет</div>
       </div>
     </div>
   </section>
 
+  <!-- Бегущая строка -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>СКИНЫ</span><span>•</span><span>3D-РЕНДЕРЫ</span><span>•</span><span>АРТЫ</span><span>•</span><span>БАННЕРЫ</span><span>•</span><span>МОДЕЛИ</span><span>•</span><span>ИКОНКИ</span><span>•</span>
+      <span>СКИНЫ</span><span>•</span><span>3D-РЕНДЕРЫ</span><span>•</span><span>АРТЫ</span><span>•</span><span>БАННЕРЫ</span><span>•</span><span>МОДЕЛИ</span><span>•</span><span>ИКОНКИ</span><span>•</span>
+    </div>
+  </div>
+
+  <!-- Почему мы -->
   <section id="why" class="section">
     <div class="section-header reveal">
-      <span class="pixel-label">// 01. ПРЕИМУЩЕСТВА</span>
-      <h2>Почему выбирают <span class="text-yellow">BzzzStudio</span></h2>
+      <span class="pixel-label">// 01. ПОЧЕМУ МЫ</span>
+      <h2>Что получаешь <span class="text-yellow">на выходе</span></h2>
     </div>
 
     <div class="features-grid">
       <div class="feature-card reveal">
         <div class="feature-icon">⛏️</div>
-        <h3>Чистый Minecraft-вайб</h3>
-        <p>Не ломаем канон, а прокачиваем его. Понимаем палитры, UV-развёртки, шейдеры и анатомию блоков.</p>
+        <h3>Понимаем Minecraft</h3>
+        <p>Знаем, как устроены модели, UV-развёртки, шейдеры и палитры. Не придётся объяснять базовые вещи с нуля.</p>
       </div>
       <div class="feature-card reveal">
         <div class="feature-icon">💎</div>
-        <h3>Аметистовое качество</h3>
-        <p>Ручная прорисовка, выверенные рендеры и исходники в высоком разрешении без размытия и артефактов.</p>
+        <h3>Чистый результат</h3>
+        <p>Отдаём нормальные рендеры в высоком разрешении, без мыла и артефактов. По договорённости — исходники.</p>
       </div>
       <div class="feature-card reveal">
         <div class="feature-icon">🐝</div>
-        <h3>Скорость как у пчёлки</h3>
-        <p>Чёткие дедлайны, оперативные правки и связь напрямую без бюрократии. Работаем на результат.</p>
+        <h3>Сроки без тумана</h3>
+        <p>Сразу говорим, сколько займёт задача, и держим темп. Правки обсуждаем до старта, а не в последний момент.</p>
       </div>
       <div class="feature-card reveal">
         <div class="feature-icon">🎨</div>
-        <h3>Индивидуальный стиль</h3>
-        <p>Скины, арты, логотипы и оформление под концепт именно твоего проекта или сервера.</p>
+        <h3>Под твой проект</h3>
+        <p>Подстраиваем цвета и настроение под лор сервера или персонажа. Никаких одинаковых шаблонов.</p>
       </div>
     </div>
   </section>
 
+  <!-- Портфолио -->
   <section id="works" class="section">
     <div class="section-header reveal">
-      <span class="pixel-label">// 02. ПОРТФОЛИО</span>
-      <h2>Наши <span class="text-purple">работы</span></h2>
+      <span class="pixel-label">// 02. РАБОТЫ</span>
+      <h2>Примеры <span class="text-purple">наших работ</span></h2>
     </div>
 
     <div class="works-grid">
@@ -97,7 +116,7 @@
       </div>
       <div class="work-card reveal">
         <img src="work2.png" alt="Работа 2" onerror="this.src='https://placehold.co/600x400/1a1329/9d65ff?text=Work+2'">
-        <div class="work-info"><span>Скин / Модель</span></div>
+        <div class="work-info"><span>Скин / модель</span></div>
       </div>
       <div class="work-card reveal">
         <img src="work3.png" alt="Работа 3" onerror="this.src='https://placehold.co/600x400/241a38/ffd100?text=Work+3'">
@@ -105,7 +124,7 @@
       </div>
       <div class="work-card reveal">
         <img src="work4.png" alt="Работа 4" onerror="this.src='https://placehold.co/600x400/1a1329/ffd100?text=Work+4'">
-        <div class="work-info"><span>Баннер / Оформление</span></div>
+        <div class="work-info"><span>Баннер / оформление</span></div>
       </div>
       <div class="work-card reveal">
         <img src="work5.png" alt="Работа 5" onerror="this.src='https://placehold.co/600x400/1a1329/9d65ff?text=Work+5'">
@@ -118,37 +137,62 @@
     </div>
   </section>
 
+  <!-- Общий лор + вкладки характеров -->
   <section id="lore" class="section">
     <div class="section-header reveal">
-      <span class="pixel-label">// 03. ЛОР ВСЕЛЕННОЙ</span>
-      <h2>Хранители <span class="text-yellow">BzzzStudio</span></h2>
+      <span class="pixel-label">// 03. ЛОР</span>
+      <h2>История <span class="text-yellow">Громыха и Вжика</span></h2>
     </div>
 
+    <!-- Общий сюжет (замени текст на свой, когда будет готов) -->
+    <div class="lore-main reveal">
+      <div class="lore-main-text">
+        <h3>Как всё началось</h3>
+        <p>
+          Громых и Вжик появились в одном и том же старом мире — на границе заброшенной аметистовой шахты и дикого улья. Громых собирался веками из обломков породы и кристаллов: медленный, тяжёлый, он следил, чтобы своды не рухнули. Вжик — шустрая пчела, которая однажды надышалась аметистовой пыльцы и научилась проноситься сквозь блоки, подмечая всё за секунду.
+        </p>
+        <p>
+          Когда шахта начала осыпаться, Громых держал камни, а Вжик носилась между мирами и таскала идеи, цвета и куски чужих построек. Так вокруг них собралась мастерская BzzzStudio: один отвечает за основу и порядок, вторая — за скорость, цвет и безумные идеи.
+        </p>
+      </div>
+      <div class="lore-visual">
+        <div class="lore-badge">Связанная история</div>
+        <div class="lore-pixels">
+          <span class="px p1"></span>
+          <span class="px p2"></span>
+          <span class="px p3"></span>
+          <span class="px p4"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Кнопки персонажей (пока просто характер/роль) -->
     <div class="lore-container reveal">
       <div class="lore-tabs">
-        <button class="lore-tab active" data-target="golem">Аметистовый Голем</button>
-        <button class="lore-tab" data-target="bee">Пчёлка Bzzz</button>
+        <button class="lore-tab active" data-target="golem">Громых — характер</button>
+        <button class="lore-tab" data-target="bee">Вжик — характер</button>
       </div>
 
       <div class="lore-panel active" id="golem">
-        <h3>Аметистовый Голем — Хранитель Формы</h3>
-        <p>Рождённый в глубоких друзовых пещерах на стыке скал и кристаллов, Голем веками собирал осколки аметиста, чтобы сохранять гармонию пиксельных миров. Его фиолетовая броня впитала свет тысяч блоков, а зелёные лозы на плечах напоминают о жизни, пробивающейся сквозь камень.</p>
-        <p>В студии Голем отвечает за структуру, пропорции и дисциплину: следит, чтобы каждый рендер и модель были крепкими, как обсидиан, и чистыми, как гранёный кристалл.</p>
+        <h3>Громых</h3>
+        <p><strong>Характер:</strong> спокойный, упрямый, немного ворчливый перфекционист. Не любит суету и спешку, зато замечает перекос в один пиксель.</p>
+        <p><strong>В студии:</strong> отвечает за 3D-модели, рендеры, композицию и финальную сборку. Если работа должна держаться крепко — это к нему.</p>
       </div>
 
       <div class="lore-panel" id="bee">
-        <h3>Пчёлка Bzzz — Мастер Пиксельного Нектара</h3>
-        <p>Стремительная искательница ярких идей, чьё жало покрыто кристаллической пыльцой. Пчёлка летает между мирами в поисках сочных оттенков жёлтого и фиолетового, опыляя проекты креативом и превращая обычные скины в нектар визуального удовольствия.</p>
-        <p>В студии Bzzz отвечает за динамику, цветовые акценты и смелые решения. Если нужно добавить работе искры и движения — она уже жужжит рядом.</p>
+        <h3>Вжик</h3>
+        <p><strong>Характер:</strong> гиперактивная, любопытная, вечно куда-то спешит. Схватывает идею на лету и обожает яркие жёлтые акценты.</p>
+        <p><strong>В студии:</strong> отвечает за скины, пиксель-арт, баннеры, иконки и смелые цветовые решения. Если нужна искра — она уже рядом.</p>
       </div>
     </div>
   </section>
 
+  <!-- Соцсети -->
   <section id="socials" class="section footer-section">
     <div class="socials-box reveal">
-      <span class="pixel-label">// 04. КОМЬЮНИТИ</span>
-      <h2>Готовы создать свой <span class="text-yellow">мир</span>?</h2>
-      <p>Пиши нам в любую удобную площадку — обсудим идею, сроки и соберём твой проект.</p>
+      <span class="pixel-label">// 04. СВЯЗЬ</span>
+      <h2>Есть задача? <span class="text-yellow">Напиши нам</span></h2>
+      <p>Можно сразу с референсами и ТЗ, а можно просто с идеей в голове — разберёмся вместе.</p>
       <div class="social-buttons">
         <a href="https://vk.ru/bzzzstudio" target="_blank" rel="noopener" class="btn btn-social vk">ВКонтакте</a>
         <a href="https://discord.gg/fTebRVvXNB" target="_blank" rel="noopener" class="btn btn-social discord">Discord</a>
@@ -157,9 +201,15 @@
     </div>
 
     <footer class="footer">
-      <p>© <span id="year"></span> BzzzStudio. Сделано с любовью к пикселям и аметисту.</p>
+      <p>© <span id="year"></span> BzzzStudio. Громых и Вжик на связи.</p>
     </footer>
   </section>
+
+  <!-- Лайтбокс для работ -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">✕</button>
+    <img src="" alt="Просмотр работы" id="lightboxImg">
+  </div>
 
   <script src="script.js"></script>
 </body>

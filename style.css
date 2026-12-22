@@ -181,28 +181,6 @@ body {
   80% { transform: translate(4px, -2px) rotate(1deg); }
 }
 
-/* Бегущая строка */
-.marquee {
-  position: relative; z-index: 3;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  background: rgba(25, 17, 41, 0.65);
-  overflow: hidden;
-  padding: 12px 0;
-}
-.marquee-track {
-  display: flex; gap: 28px;
-  width: max-content;
-  font-family: var(--pixel); font-size: 11px;
-  color: var(--text-muted);
-  animation: marquee 22s linear infinite;
-}
-.marquee-track span:nth-child(odd) { color: var(--yellow); }
-@keyframes marquee {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-
 /* Секции */
 .section {
   position: relative; z-index: 3;

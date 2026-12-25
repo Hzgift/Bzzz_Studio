@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BzzzStudio — Minecraft дизайн, скины, рендеры</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Пиксельный прогресс скролла -->
+  <div class="scroll-progress-wrap">
+    <div class="scroll-progress" id="scrollProgress"></div>
+  </div>
+
+  <!-- Фон -->
+  <div class="bg-grid"></div>
+  <div class="glow-orb orb-purple"></div>
+  <div class="glow-orb orb-yellow"></div>
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Шапка -->
+  <header class="navbar">
+    <a href="#" class="logo">
+      <span class="logo-cube" id="logoCube">■</span> Bzzz<span>Studio</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#why">Почему мы</a>
+      <a href="#works">Работы</a>
+      <a href="#lore">Лор</a>
+      <a href="#socials" class="btn-nav">Связаться</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content reveal">
+      <div class="badge">BZZZ STUDIO // MINECRAFT DESIGN</div>
+      <h1>Куем <span class="text-yellow">визуал</span> для <span class="text-purple">Minecraft-проектов</span></h1>
+      <p class="hero-sub">
+        Скины, 3D-аватарки, баннеры, арты и оформление для серверов и контент-мейкеров — аметистового качества
+      </p>
+      <div class="hero-btns">
+        <a href="#works" class="btn btn-primary">Посмотреть работы</a>
+        <a href="#lore" class="btn btn-outline">Кто мы такие</a>
+      </div>
+    </div>
+
+    <div class="hero-mascots reveal">
+      <div class="mascot-card tilt" data-speed="0.04" id="cardGolem" title="Кликни по Громыху">
+        <div class="mascot-tag">Основа</div>
+        <img src="golem.png" alt="Громых" onerror="this.src='https://placehold.co/300x360/1a1329/9d65ff?text=Gromykh'">
+        <div class="mascot-name">Громых</div>
+        <div class="mascot-role">голем • 3D и порядок</div>
+      </div>
+      <div class="mascot-card tilt" data-speed="0.07" id="cardBee" title="Кликни по Вжику">
+        <div class="mascot-tag yellow-tag">Движ</div>
+        <img src="bee.png" alt="Вжик" onerror="this.src='https://placehold.co/300x360/261f14/ffd100?text=Vzhik'">
+        <div class="mascot-name">Вжик</div>
+        <div class="mascot-role">пчела • скины и цвет</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Почему мы -->
+  <section id="why" class="section">
+    <div class="section-header reveal">
+      <span class="pixel-label">// 01. ПОЧЕМУ МЫ</span>
+      <h2>Что мы <span class="text-yellow">даем?</span></h2>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">⛏️</div>
+        <h3>Понимаем, что тебе нужно</h3>
+        <p>Сделаем всё идеально по твоему описанию, чтобы получилось даже лучше, чем ты ожидал, и глаза засияли, как аметист, от такого визуала.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">💎</div>
+        <h3>Всегда с бонусами</h3>
+        <p>Часто делаем что-то в подарок, проводим розыгрыши и конкурсы на бесплатные услуги.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🐝</div>
+        <h3>Приятные сроки</h3>
+        <p>Сразу говорим, сколько займёт задача, и держим темп. Наша быстрая пчёлка Вжик никогда не задержит заказ!</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🎨</div>
+        <h3>Поддержка</h3>
+        <p>Если что-то пойдёт не так, в нашем <a href="https://discord.gg/fTebRVvXNB" target="_blank" rel="noopener">дискорде</a> и <a href="https://t.me/Bzzz_Studio_BOT" target="_blank" rel="noopener">ТГ-боте</a> есть поддержка, которая обязательно вам поможет.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Портфолио -->
+  <section id="works" class="section">
+    <div class="section-header reveal">
+      <span class="pixel-label">// 02. РАБОТЫ</span>
+      <h2>Примеры <span class="text-purple">наших работ</span></h2>
+    </div>
+
+    <div class="works-grid">
+      <div class="work-card reveal">
+        <img src="work1.png" alt="Работа 1" onerror="this.src='https://placehold.co/600x400/1a1329/ffd100?text=Work+1'">
+        <div class="work-info"><span>Рендер персонажа</span></div>
+      </div>
+      <div class="work-card reveal">
+        <img src="work2.png" alt="Работа 2" onerror="this.src='https://placehold.co/600x400/1a1329/9d65ff?text=Work+2'">
+        <div class="work-info"><span>Скин / модель</span></div>
+      </div>
+      <div class="work-card reveal">
+        <img src="work3.png" alt="Работа 3" onerror="this.src='https://placehold.co/600x400/241a38/ffd100?text=Work+3'">
+        <div class="work-info"><span>Арт для сервера</span></div>
+      </div>
+      <div class="work-card reveal">
+        <img src="work4.png" alt="Работа 4" onerror="this.src='https://placehold.co/600x400/1a1329/ffd100?text=Work+4'">
+        <div class="work-info"><span>Баннер / оформление</span></div>
+      </div>
+      <div class="work-card reveal">
+        <img src="work5.png" alt="Работа 5" onerror="this.src='https://placehold.co/600x400/1a1329/9d65ff?text=Work+5'">
+        <div class="work-info"><span>3D-сцена</span></div>
+      </div>
+      <div class="work-card reveal">
+        <img src="work6.png" alt="Работа 6" onerror="this.src='https://placehold.co/600x400/241a38/ffd100?text=Work+6'">
+        <div class="work-info"><span>Иконки и пиксель-арт</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Общий лор + вкладки характеров -->
+  <section id="lore" class="section">
+    <div class="section-header reveal">
+      <span class="pixel-label">// 03. ЛОР</span>
+      <h2>История <span class="text-yellow">Громыха и Вжика</span></h2>
+    </div>
+
+    <!-- Общий сюжет -->
+    <div class="lore-main reveal">
+      <div class="lore-main-text">
+        <h3>Как всё началось</h3>
+
+        <div class="lore-collapsible" id="loreCollapsible">
+          <p>
+            Когда-то давно, глубоко в пещерах светящихся ягод и аметистовых жил, существовала подземная мастерская. Там под землёй обитала пара мастеров, добывавших аметисты и ковавших из них удивительной красоты вещи для деревни, что проживала на поверхности. Медный голем Громых был простым сортировщиком в этой мастерской, но, несмотря на то что он никогда сам не занимался ремеслом, он всегда вдохновлялся тем, какие невероятные вещи делают эти мастера, для которых он постоянно сортировал ресурсы. Он мечтал когда-то стать таким же творцом, как и они. Но время шло, люди ушли, шахты опустели, а старую мастерскую заполнила тишина. Вскоре в пещере случился обвал, и Громых остался один.
+          </p>
+          <p>
+            За годы одиночества он оброс аметистом. Всё это время он ждал, пока в пещере снова появится жизнь, и за это долгое время он, как и мечтал, обучился ремеслу. От скуки за всё это время он выковал много разных статуй, инструментов и украшений из аметиста, но постепенно он начинал ржаветь, и заниматься своим любимым делом становилось всё труднее. Но однажды появилась она — пчёлка по имени Вжик. Она была обычной пчёлкой, которая любила летать слишком далеко от улья. Однажды она снова отбилась от улья и упала в глубокую пещеру, в результате чего потеряла жало, а без него пчёлка долго не проживёт.
+          </p>
+          <p>
+            Громых, заметив пчёлку, поднял её и, дабы не дать ей погибнуть, сделал то, что умел лучше всего — выковал ей новое жало из осколка аметиста. Так Вжик выжила, и в благодарность она поделилась своим мёдом, который пропитал аметистовое тело Громыха, остановив ржавчину и дав ему былую лёгкость в руках, позволившую ему продолжить ковать. Вместе они нашли выход из пещеры и новую деревню. Они открыли свою мастерскую «Бззз Студия» и так же, как и в былые времена, стали ковать из аметиста для жителей деревни.
+          </p>
+        </div>
+
+        <button class="lore-toggle-btn" id="loreToggleBtn">Читать дальше ▾</button>
+      </div>
+
+      <div class="lore-visual">
+        <div class="lore-badge">Связанная история</div>
+        <div class="lore-pixels">
+          <span class="px p1"></span>
+          <span class="px p2"></span>
+          <span class="px p3"></span>
+          <span class="px p4"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Кнопки персонажей -->
+    <div class="lore-container reveal">
+      <div class="lore-tabs">
+        <button class="lore-tab active" data-target="golem">Громых — характер</button>
+        <button class="lore-tab" data-target="bee">Вжик — характер</button>
+      </div>
+
+      <div class="lore-panel active" id="golem">
+        <h3>Громых</h3>
+        <p><strong>Характер:</strong> спокойный, упрямый и немного ворчливый перфекционист. Не любит суету и спешку, зато легко замечает перекос в один пиксель и куёт искуснее любого мастера.</p>
+      </div>
+
+      <div class="lore-panel" id="bee">
+        <h3>Вжик</h3>
+        <p><strong>Характер:</strong> гиперактивная, любопытная и вечно куда-то спешит. Схватывает идею на лету и обожает яркие цвета.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Соцсети -->
+  <section id="socials" class="section footer-section">
+    <div class="socials-box reveal">
+      <span class="pixel-label">// 04. СВЯЗЬ</span>
+      <h2>Есть задача? <span class="text-yellow">Напиши нам</span></h2>
+      <p>Можно сразу с референсами и ТЗ, а можно просто с идеей в голове — разберёмся вместе.</p>
+      <div class="social-buttons">
+        <a href="https://vk.ru/bzzzstudio" target="_blank" rel="noopener" class="btn btn-social vk">ВКонтакте</a>
+        <a href="https://discord.gg/fTebRVvXNB" target="_blank" rel="noopener" class="btn btn-social discord">Discord</a>
+        <a href="https://t.me/BzzzStudio" target="_blank" rel="noopener" class="btn btn-social tg">Telegram</a>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> BzzzStudio. Громых и Вжик ждут твоего заказа!</p>
+    </footer>
+  </section>
+
+  <!-- Лайтбокс для работ -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">✕</button>
+    <img src="" alt="Просмотр работы" id="lightboxImg">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

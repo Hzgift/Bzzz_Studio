@@ -384,3 +384,14 @@ body {
   .lore-main { grid-template-columns: 1fr; }
   .lore-visual { border-left: none; border-top: 1px dashed var(--border); padding-left: 0; padding-top: 20px; }
 }
+
+.feature-card p a {
+  color: var(--yellow);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s;
+}
+.feature-card p a:hover {
+  color: var(--yellow-soft);
+}

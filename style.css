@@ -160,10 +160,11 @@ body {
 .btn-outline:hover { background: rgba(157, 101, 255, 0.2); transform: translateY(-2px); }
 
 /* Маскоты */
+/* Маскоты */
 .hero-mascots { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .mascot-card {
   background: var(--bg-card); border: 2px solid var(--border);
-  border-radius: 12px; padding: 16px; text-align: center;
+  border-radius: 12px; padding: 18px 6px 14px; text-align: center;
   position: relative; box-shadow: 0 8px 0 rgba(0, 0, 0, 0.35);
   transition: transform 0.25s ease, border-color 0.25s, box-shadow 0.25s;
   animation: float 5s ease-in-out infinite;
@@ -172,34 +173,24 @@ body {
 }
 .mascot-card:nth-child(2) { animation-delay: 1.2s; }
 .mascot-card:hover { border-color: var(--yellow); box-shadow: 0 8px 0 rgba(0,0,0,0.35), 0 0 28px rgba(255,209,0,0.18); }
+
 .mascot-card img {
-  width: 100%; height: 190px; object-fit: contain;
-  image-rendering: pixelated; display: block; margin: 0 auto 10px;
+  width: 100%; height: 230px; object-fit: contain;
+  image-rendering: pixelated; display: block; margin: 0 auto 4px;
+  transform: scale(1.22);
   transition: transform 0.25s ease;
 }
-.mascot-card:hover img { transform: scale(1.05); }
+.mascot-card:hover img { transform: scale(1.32); }
+
 .mascot-tag {
-  position: absolute; top: 10px; left: 10px;
+  position: absolute; top: 10px; left: 10px; z-index: 2;
   font-family: var(--pixel); font-size: 8px;
   padding: 5px 7px; background: var(--purple);
   color: #fff; border-radius: 4px;
 }
 .yellow-tag { background: var(--yellow); color: #161022; }
-.mascot-name { font-weight: 800; font-size: 16px; color: var(--text); }
-.mascot-role { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
-
-@keyframes float {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-10px); }
-}
-.mascot-card.shake { animation: shake 0.45s ease; }
-@keyframes shake {
-  0%, 100% { transform: translate(0, 0) rotate(0); }
-  20% { transform: translate(-6px, 4px) rotate(-2deg); }
-  40% { transform: translate(6px, -4px) rotate(2deg); }
-  60% { transform: translate(-4px, 2px) rotate(-1deg); }
-  80% { transform: translate(4px, -2px) rotate(1deg); }
-}
+.mascot-name { font-weight: 800; font-size: 16px; color: var(--text); position: relative; z-index: 2; }
+.mascot-role { font-size: 12px; color: var(--text-muted); margin-top: 2px; position: relative; z-index: 2; }
 
 /* Секции */
 .section {

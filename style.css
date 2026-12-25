@@ -24,13 +24,13 @@ body {
   line-height: 1.6;
 }
 
-/* ===== ПИКСЕЛЬНЫЙ ПРОГРЕСС СКРОЛЛА ===== */
+/* ===== ПИКСЕЛЬНЫЙ ГРАДИЕНТНЫЙ ПРОГРЕСС СКРОЛЛА ===== */
 .scroll-progress-wrap {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
-  height: 8px;
+  height: 10px;
   background: #140d24;
   z-index: 100;
   border-bottom: 2px solid #0a0712;
@@ -38,20 +38,7 @@ body {
 .scroll-progress {
   height: 100%;
   width: 0%;
-  background-image:
-    repeating-linear-gradient(
-      90deg,
-      var(--purple) 0px,
-      var(--purple) 10px,
-      #140d24 10px,
-      #140d24 12px,
-      var(--yellow) 12px,
-      var(--yellow) 22px,
-      #140d24 22px,
-      #140d24 24px
-    );
-  background-size: 24px 100%;
-  background-repeat: repeat-x;
+  background-color: var(--purple);
   image-rendering: pixelated;
   box-shadow: 0 2px 0 rgba(0, 0, 0, 0.55);
   transition: width 0.06s linear;

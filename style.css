@@ -24,25 +24,6 @@ body {
   line-height: 1.6;
 }
 
-/* ===== ПИКСЕЛЬНЫЙ ГРАДИЕНТНЫЙ ПРОГРЕСС СКРОЛЛА ===== */
-.scroll-progress-wrap {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 10px;
-  background: #140d24;
-  z-index: 100;
-  border-bottom: 2px solid #0a0712;
-}
-.scroll-progress {
-  height: 100%;
-  width: 0%;
-  background-color: var(--purple);
-  image-rendering: pixelated;
-  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.55);
-  transition: width 0.06s linear;
-}
 
 /* Фон */
 .bg-grid {
